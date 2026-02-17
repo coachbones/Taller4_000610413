@@ -1,0 +1,32 @@
+1. primero habia creado de manera incorrecta confidencial.sh 
+2. se genero la eliminacion del archivo , y se creo nuevamente touch comand
+3. al realizar comand cat , me denego el permiso de acceso 
+4. al intentar realizar una edicion con el comand nano, el acceso fue denegado
+5. al intentar ejecutarlo, me salio acceso denegado 
+
+s -l
+total 4
+-rw-rw-r-- 1 mint mint  0 Feb 17 03:10 bitacora.txt
+---------- 1 mint mint 18 Feb 17 03:19 confidencial.sh
+
+este es uno de los ejemplo de ejecucion correcta 
+
+
+6. funcionamiento de los numeros
+Read = 4
+Write = 2
+exECUTE = 1
+
+4+2 = 6
+4
+0
+=640 es el numero de funcionamiento , se aplica mediante chmod 640 confidencial.sh
+
+7. Al aplicar el numero de funcionamiento , se genero esto 
+ls -l
+total 8
+-rw-rw-r-- 1 mint mint 664 Feb 17 03:31 bitacora.txt
+-rw-r----- 1 mint mint  18 Feb 17 03:19 confidencial.sh
+
+8. Al intentar realizar la eliminacion de los archivos CajaFuerte/oro.txt me salio acceso denegado.
+esto es porque necesito los permisos de escritura en la carpeta
